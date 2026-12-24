@@ -140,4 +140,4 @@ php tests/Functional/console d:s:u -f --env=test
 
 ## License
 
-MIT — see `composer.json` (`"license": "MIT"`). No `LICENSE` file is present in the repository.
+MIT
